@@ -20,7 +20,7 @@ This README is really not that great because I focus on writing good code and no
 Custom 64 bit operating system kernel written from scratch.
 - IDT / interrupts
 - E820 memory parsing
-- PMM with PAE paging
+- PMM with 4 level paging
 - VESA display and graphics
 
 ### Aed (Assembly Editor)
